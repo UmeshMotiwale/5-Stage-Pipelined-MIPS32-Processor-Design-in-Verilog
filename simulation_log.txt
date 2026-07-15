@@ -1,0 +1,37 @@
+VCD info: dumpfile pipeline_wave.vcd opened for output.
+Cycle 1 | PC=0 | IF/ID instr=00000000 | stall=0 | branch_taken=0
+Cycle 2 | PC=4 | IF/ID instr=18010005 | stall=0 | branch_taken=0
+Cycle 3 | PC=8 | IF/ID instr=1802000a | stall=0 | branch_taken=0
+Cycle 4 | PC=12 | IF/ID instr=00221800 | stall=0 | branch_taken=0
+Cycle 5 | PC=16 | IF/ID instr=28030000 | stall=0 | branch_taken=0
+Cycle 6 | PC=20 | IF/ID instr=24040000 | stall=0 | branch_taken=0
+Cycle 7 | PC=24 | IF/ID instr=04812800 | stall=1 | branch_taken=0
+Cycle 8 | PC=24 | IF/ID instr=04812800 | stall=0 | branch_taken=0
+Cycle 9 | PC=28 | IF/ID instr=2c000001 | stall=0 | branch_taken=1
+Cycle 10 | PC=32 | IF/ID instr=00000000 | stall=0 | branch_taken=0
+Cycle 11 | PC=36 | IF/ID instr=18060001 | stall=0 | branch_taken=0
+Cycle 12 | PC=40 | IF/ID instr=fc000000 | stall=0 | branch_taken=0
+Cycle 13 | PC=44 | IF/ID instr=xxxxxxxx | stall=0 | branch_taken=0
+Cycle 14 | PC=48 | IF/ID instr=xxxxxxxx | stall=0 | branch_taken=0
+Cycle 15 | PC=52 | IF/ID instr=xxxxxxxx | stall=0 | branch_taken=0
+Cycle 16 | PC=56 | IF/ID instr=xxxxxxxx | stall=0 | branch_taken=0
+Cycle 17 | PC=60 | IF/ID instr=xxxxxxxx | stall=0 | branch_taken=0
+Cycle 18 | PC=64 | IF/ID instr=xxxxxxxx | stall=0 | branch_taken=0
+Cycle 19 | PC=68 | IF/ID instr=xxxxxxxx | stall=0 | branch_taken=0
+Cycle 20 | PC=72 | IF/ID instr=xxxxxxxx | stall=0 | branch_taken=0
+Cycle 21 | PC=76 | IF/ID instr=xxxxxxxx | stall=0 | branch_taken=0
+Cycle 22 | PC=80 | IF/ID instr=xxxxxxxx | stall=0 | branch_taken=0
+Cycle 23 | PC=84 | IF/ID instr=xxxxxxxx | stall=0 | branch_taken=0
+Cycle 24 | PC=88 | IF/ID instr=xxxxxxxx | stall=0 | branch_taken=0
+Cycle 25 | PC=92 | IF/ID instr=xxxxxxxx | stall=0 | branch_taken=0
+
+--------- Final Register File ----------
+R1 = 5 (expect 5)
+R2 = 10 (expect 10)
+R3 = 15 (expect 15)
+R4 = 15 (expect 15)
+R5 = 10 (expect 10)
+R6 = 1 (expect 1)
+R9 = 0 (expect 0, branch-delay slot flushed)
+MEM[0] = 15 (expect 15)
+testbench.v:78: $finish called at 255000 (1ps)
